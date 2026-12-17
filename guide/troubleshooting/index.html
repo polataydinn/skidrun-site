@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-page-lang="en" data-script="latin">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="google-adsense-account" content="ca-pub-4187296694066185" />
+    <script>
+      // the game needs a secure context; the live site redirects plain http to https (local hosts are untouched)
+      if (location.protocol === 'http:' && /(^|\.)skid\.run$/.test(location.hostname)) location.replace('https://skid.run' + location.pathname + location.search + location.hash);
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#1b1f3b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!--seo:start-->
+    <title>Troubleshooting and performance | SKIDRUN</title>
+    <meta name="description" content="Fix a black screen, low frame rate, missing sound, a captured mouse or an offline leaderboard in SKIDRUN, and get the game running well on a phone." />
+    <link rel="canonical" href="https://skid.run/guide/troubleshooting/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="SKIDRUN" />
+    <meta property="og:title" content="Troubleshooting and performance | SKIDRUN" />
+    <meta property="og:description" content="Fix a black screen, low frame rate, missing sound, a captured mouse or an offline leaderboard in SKIDRUN, and get the game running well on a phone." />
+    <meta property="og:url" content="https://skid.run/guide/troubleshooting/" />
+    <meta property="og:image" content="https://skid.run/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SKIDRUN" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Troubleshooting and performance | SKIDRUN" />
+    <meta name="twitter:description" content="Fix a black screen, low frame rate, missing sound, a captured mouse or an offline leaderboard in SKIDRUN, and get the game running well on a phone." />
+    <meta name="twitter:image" content="https://skid.run/og-card.jpg" />
+    <link rel="alternate" hreflang="en" href="https://skid.run/guide/troubleshooting/" />
+    <link rel="alternate" hreflang="tr" href="https://skid.run/tr/guide/troubleshooting/" />
+    <link rel="alternate" hreflang="x-default" href="https://skid.run/guide/troubleshooting/" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://skid.run/#org","name":"Porsuk Games","url":"https://skid.run/","email":"hello@skid.run","logo":{"@type":"ImageObject","url":"https://skid.run/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://skid.run/#website","url":"https://skid.run/","name":"SKIDRUN","inLanguage":["en","tr","de","fr","es","pt-BR","it","ru","pl","nl","uk","ja","ko","zh-CN","zh-TW","ar","hi","id"],"publisher":{"@id":"https://skid.run/#org"}},{"@type":"WebPage","@id":"https://skid.run/guide/troubleshooting/#webpage","url":"https://skid.run/guide/troubleshooting/","name":"Troubleshooting and performance | SKIDRUN","description":"Fix a black screen, low frame rate, missing sound, a captured mouse or an offline leaderboard in SKIDRUN, and get the game running well on a phone.","inLanguage":"en","isPartOf":{"@id":"https://skid.run/#website"},"about":{"@id":"https://skid.run/#game"},"breadcrumb":{"@id":"https://skid.run/guide/troubleshooting/#breadcrumb"},"publisher":{"@id":"https://skid.run/#org"}},{"@type":"BreadcrumbList","@id":"https://skid.run/guide/troubleshooting/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"SKIDRUN","item":"https://skid.run/en/"},{"@type":"ListItem","position":2,"name":"Guide","item":"https://skid.run/guide/"},{"@type":"ListItem","position":3,"name":"Troubleshooting and performance","item":"https://skid.run/guide/troubleshooting/"}]},{"@type":"Article","@id":"https://skid.run/guide/troubleshooting/#article","headline":"Troubleshooting and performance","description":"Fix a black screen, low frame rate, missing sound, a captured mouse or an offline leaderboard in SKIDRUN, and get the game running well on a phone.","inLanguage":"en","url":"https://skid.run/guide/troubleshooting/","mainEntityOfPage":{"@id":"https://skid.run/guide/troubleshooting/#webpage"},"image":"https://skid.run/og-card.jpg","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@id":"https://skid.run/#org"},"publisher":{"@id":"https://skid.run/#org"},"about":{"@id":"https://skid.run/#game"},"isPartOf":{"@id":"https://skid.run/guide/#webpage"}}]}</script>
+    <!--seo:end-->
+    <script type="module" crossorigin src="/assets/guide-D52jv8Qc.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-CyxyHGGP.js">
+    <link rel="modulepreload" crossorigin href="/assets/langmenu-B1eoCVOu.js">
+    <link rel="stylesheet" crossorigin href="/assets/langmenu-BfeTa0Fd.css">
+  </head>
+  <body class="legal-page guide-page">
+    <div id="app" data-pre="en">
+<a class="skip" href="#main">Skip to the text</a>
+<header class="mast">
+  <a class="mast-logo" href="/en/" aria-label="SKIDRUN" dir="ltr"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 112" role="img" aria-label="SKIDRUN">
+<title>SKIDRUN</title>
+<defs>
+<linearGradient id="lgmf" x1="0" y1="0" x2="0" y2="68" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe45c"/><stop offset=".55" stop-color="#ffb12e"/><stop offset="1" stop-color="#ff5a2a"/></linearGradient>
+<linearGradient id="lgmt" x1="0" y1="0" x2="394" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff7a2e" stop-opacity="0"/><stop offset=".35" stop-color="#ff7a2e" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a2a" stop-opacity=".95"/></linearGradient>
+</defs>
+<g fill="none" stroke="url(#lgmt)" stroke-width="7" stroke-dasharray="4 3">
+<path d="M6 100 C 90 104, 180 92, 380 70"/><path d="M6 89 C 90 93, 180 81, 380 59"/>
+</g>
+<g transform="translate(24 10) skewX(-13)" fill="none" stroke-linejoin="miter" stroke-miterlimit="3" stroke-linecap="square">
+<g stroke="#1b1f3b" stroke-opacity=".28" stroke-width="26" transform="translate(4 7)"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+<g stroke="#1b1f3b" stroke-width="25"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+<g stroke="url(#lgmf)" stroke-width="13"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+<g stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="butt" transform="translate(-2.2 -2.6)"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+</g>
+</svg></a>
+  <nav aria-label="Main"><ul>
+    <li><a href="/guide/" aria-current="page">Guide</a></li>
+    <li><a href="/about">About</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul></nav>
+  <details class="lang" id="lang-top" data-lang-menu><summary><span class="sr">Language: </span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c-2.6 2.4-2.6 12.6 0 15M10 2.5c2.6 2.4 2.6 12.6 0 15"/></svg><span class="lang-cur" lang="en">English</span></summary>
+    <ul class="lang-list" role="list"><li><a href="/guide/troubleshooting/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li><li><a href="/tr/guide/troubleshooting/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li></ul></details>
+  <a class="mast-play" href="/">Play SKIDRUN</a>
+</header>
+<main id="main" class="legal paper guide">
+  <article class="wrap legal-in">
+    <nav class="g-crumbs" aria-label="You are here"><ol><li><a href="/en/">SKIDRUN</a></li><li><a href="/guide/">Guide</a></li><li><span aria-current="page">Troubleshooting and performance</span></li></ol></nav>
+    <header class="legal-head">
+      <h1>Troubleshooting and performance</h1>
+      <p class="legal-lead">SKIDRUN runs in the browser with no download, so most problems come from the browser, the graphics driver or the network rather than from the game itself. This page goes through the common ones in the order people usually meet them.</p>
+      <p class="legal-date num"><span>Last reviewed</span> <time datetime="2026-12-14">2026-12-14</time></p>
+      <p class="g-play"><a class="btn btn-go" href="/"><span>Play SKIDRUN</span></a></p>
+    </header>
+    <nav class="legal-toc" aria-label="On this page"><p class="kicker">On this page</p><ol><li><a href="#s1">The game does not start</a></li><li><a href="#s2">Low frame rate or a hot laptop</a></li><li><a href="#s3">No sound</a></li><li><a href="#s4">The mouse disappears, or the run pauses by itself</a></li><li><a href="#s5">Full screen</a></li><li><a href="#s6">The leaderboard says it is offline</a></li><li><a href="#s7">Phones and tablets</a></li><li><a href="#s8">My times are gone</a></li><li><a href="#s9">Reporting a bug</a></li></ol></nav>
+    
+    <section class="legal-sec" id="s1" aria-labelledby="h1">
+      <h2 id="h1"><span class="secno num">01</span>The game does not start</h2>
+      <p>The game draws everything with WebGL, the 3D graphics interface built into every current browser. If WebGL is not available, the loading screen with the SKIDRUN logo never gives way to the menu. Check these in order:</p><ol><li>Use a current version of Chrome, Edge, Firefox or Safari. Very old browsers and some in-app browsers (the ones that open when you tap a link inside a chat or social app) may lack what the game needs. If you came from such a link, open skid.run in your normal browser.</li><li>Make sure hardware acceleration is on. In Chrome and Edge it is under Settings, System, &quot;Use graphics acceleration when available&quot;. After switching it on, restart the browser.</li><li>Open the address with https. The game needs a secure connection; skid.run sends plain http visitors to https automatically.</li><li>Update your graphics driver if your computer is old or has not been updated for a long time. A browser can switch WebGL off for drivers it does not trust.</li><li>Try a private window. If the game starts there, an extension is in the way; switch extensions off one by one to find it.</li></ol><p>JavaScript must be on. The game is a program that runs in the page; without JavaScript you only see the text version of the home page.</p>
+    </section><section class="legal-sec" id="s2" aria-labelledby="h2">
+      <h2 id="h2"><span class="secno num">02</span>Low frame rate or a hot laptop</h2>
+      <p>Open Settings (the gear icon in the top corner of the menu) and look under <strong>Graphics</strong>. <strong>Quality</strong> has three steps:</p><ul><li><strong>Low</strong> draws at the screen's base resolution, switches shadows off and shows fewer spectators. This is the step for older laptops and phones.</li><li><strong>Medium</strong> keeps shadows but limits the resolution on sharp screens and thins the crowd.</li><li><strong>High</strong> uses the full resolution of high-density screens, larger shadow maps and the full crowd.</li></ul><p><strong>Camera distance</strong> changes how far behind the car the camera sits. It does not change the speed of the game much, but a closer camera can make tight corners easier to read.</p><p>Laptops often run the browser on their power-saving graphics chip. Plugging in the charger, closing other heavy tabs and, on Windows, setting the browser to &quot;High performance&quot; in the system graphics settings all help. Because every player drives the same road and the clock measures real time, a smooth frame rate makes the car easier to control, so it is worth a minute of setup.</p>
+    </section><section class="legal-sec" id="s3" aria-labelledby="h3">
+      <h2 id="h3"><span class="secno num">03</span>No sound</h2>
+      <p>Browsers do not let a page play sound until you have clicked, tapped or pressed a key on it. The engine starts making noise after your first input; that is normal.</p><p>If you still hear nothing, open Settings and check the <strong>Sound</strong> section: <strong>Master volume</strong> controls everything, <strong>Sound effects</strong> the engine, tyres and other effects. Also check that the browser tab is not muted (right-click the tab in most desktop browsers) and, on a phone, that the ring/silent switch or the media volume is not turned down. All sounds are generated by the game itself while you play, so there is nothing to download and no sound file that can fail to load.</p>
+    </section><section class="legal-sec" id="s4" aria-labelledby="h4">
+      <h2 id="h4"><span class="secno num">04</span>The mouse disappears, or the run pauses by itself</h2>
+      <p>On a computer the mouse is the gear stick. When a run starts, the game asks the browser to lock the pointer to the game, so the cursor is hidden and your hand movements go to the stick instead of moving a cursor across the screen. This is the pointer lock feature of the browser.</p><ul><li>Press <kbd>Esc</kbd> to get the cursor back. Leaving the lock pauses the run, and the pause card lets you resume, restart, open the settings or quit to the menu.</li><li>Switching to another tab or window also pauses a solo run, so a notification cannot cost you time in the middle of a corner. In a room the race keeps going, because the other drivers are still racing.</li><li>Some browsers refuse the lock right after you leave it. Click into the game once more or press any key and it asks again.</li><li>If the stick feels too fast or too slow, change <strong>Gear stick sensitivity</strong> in Settings under Controls. See <a href="/guide/manual-gearbox/">the gearbox guide</a> for how the gate works.</li></ul>
+    </section><section class="legal-sec" id="s5" aria-labelledby="h5">
+      <h2 id="h5"><span class="secno num">05</span>Full screen</h2>
+      <p>Press <kbd>F</kbd> on a keyboard, or use the full-screen button (on touch devices it sits in the corner of the menu and of the driving screen; it is also on the pause card and in Settings). On phones and tablets, entering full screen also tries to turn the screen to landscape.</p><p>iPhone Safari does not let web pages take over the whole screen, so the button is hidden there. Turning the phone sideways still gives you the most room.</p>
+    </section><section class="legal-sec" id="s6" aria-labelledby="h6">
+      <h2 id="h6"><span class="secno num">06</span>The leaderboard says it is offline</h2>
+      <p>The message &quot;The leaderboard is offline right now.&quot; means the game could not reach its server. You can keep driving: your best time and ghost are saved in your browser, and a finished run that could not be sent is kept and sent again when the connection comes back (on the next run, the next start of the game or when the browser reports it is online). Only your best queued run per map is kept.</p><p>A daily run is only accepted for a short window around its own day, so if you were offline for a long time, an old daily time may no longer count. Some privacy extensions or network filters block the game's server; if the board stays offline while other sites work, allow skid.run in the extension and try again.</p>
+    </section><section class="legal-sec" id="s7" aria-labelledby="h7">
+      <h2 id="h7"><span class="secno num">07</span>Phones and tablets</h2>
+      <ul><li>Hold the phone in landscape. The steering buttons, the gear gate and the road all have more room.</li><li>Close other apps and browser tabs before a serious attempt; phones slow down when they get warm or low on memory.</li><li>Battery saver or low power mode can limit the frame rate. Switch it off for a run if the car feels sluggish to react.</li><li>Set <strong>Quality</strong> to Low first, then raise it if the game stays smooth.</li></ul><p>The full touch layout is described in <a href="/guide/phone-and-tablet/">Driving on a phone or tablet</a>.</p>
+    </section><section class="legal-sec" id="s8" aria-labelledby="h8">
+      <h2 id="h8"><span class="secno num">08</span>My times are gone</h2>
+      <p>Your player and your local best times live in the browser's storage. Clearing site data, using a private window or switching to another browser starts you as a new player on that browser. Times the server accepted stay on the leaderboard under your old player. If you want the same player on several devices, use the optional Google sign-in described in <a href="/guide/accounts-and-data/">Accounts and your data</a>.</p>
+    </section><section class="legal-sec" id="s9" aria-labelledby="h9">
+      <h2 id="h9"><span class="secno num">09</span>Reporting a bug</h2>
+      <p>Write to <a href="mailto:hello@skid.run">hello@skid.run</a>. A useful report says:</p><ul><li>the browser and its version, and the device (for example &quot;Firefox on a Windows laptop&quot; or &quot;Safari on an iPad&quot;),</li><li>the map: the daily map number shown on the menu card, or the practice map you picked,</li><li>what you did, what you expected and what happened instead, and whether it happens every time,</li><li>a screenshot if something looks wrong on screen.</li></ul>
+    </section>
+    <aside class="g-related" aria-labelledby="rel-h"><h2 id="rel-h">Related guides</h2><ul class="g-cards"><li><a href="/guide/phone-and-tablet/"><span class="g-card-t">Driving on a phone or tablet</span><span class="g-card-d">How SKIDRUN touch controls work: steer buttons, the on-screen gear gate, automatic gas, brake and drift, fullscreen, and tips for phone players.</span></a></li><li><a href="/guide/manual-gearbox/"><span class="g-card-t">The manual gearbox explained</span><span class="g-card-d">How the SKIDRUN H-pattern gearbox works: Shift as the clutch, the mouse as the stick, the gate layout, when to shift and what a missed gear costs.</span></a></li><li><a href="/guide/accounts-and-data/"><span class="g-card-t">Accounts and your data</span><span class="g-card-d">Play SKIDRUN without an account, keep progress across devices with optional Google sign-in, and see what is stored and how to delete it.</span></a></li><li><a href="/guide/faq/"><span class="g-card-t">Frequently asked questions</span><span class="g-card-d">Short answers about SKIDRUN: the daily track, restarts, the manual gearbox, reverse, ghosts, phones, controllers, rooms, cars and deleting your data.</span></a></li></ul></aside>
+  </article>
+</main>
+<section class="g-band ink" aria-labelledby="band-h">
+  <div class="wrap g-band-in">
+    <div><h2 id="band-h">Today’s road is waiting.</h2><p class="lede">One track a day, the same for every driver, free in the browser. Your first run takes a minute.</p></div>
+    <a class="btn btn-go" href="/"><span>Play SKIDRUN</span></a>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <a class="foot-logo" dir="ltr" href="/" aria-label="Play SKIDRUN"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 394 112" role="img" aria-label="SKIDRUN">
+<title>SKIDRUN</title>
+<defs>
+<linearGradient id="lgff" x1="0" y1="0" x2="0" y2="68" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffe45c"/><stop offset=".55" stop-color="#ffb12e"/><stop offset="1" stop-color="#ff5a2a"/></linearGradient>
+<linearGradient id="lgft" x1="0" y1="0" x2="394" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff7a2e" stop-opacity="0"/><stop offset=".35" stop-color="#ff7a2e" stop-opacity=".55"/><stop offset="1" stop-color="#ff5a2a" stop-opacity=".95"/></linearGradient>
+</defs>
+<g fill="none" stroke="url(#lgft)" stroke-width="7" stroke-dasharray="4 3">
+<path d="M6 100 C 90 104, 180 92, 380 70"/><path d="M6 89 C 90 93, 180 81, 380 59"/>
+</g>
+<g transform="translate(24 10) skewX(-13)" fill="none" stroke-linejoin="miter" stroke-miterlimit="3" stroke-linecap="square">
+<g stroke="#1b1f3b" stroke-opacity=".28" stroke-width="26" transform="translate(4 7)"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+<g stroke="#1b1f3b" stroke-width="25"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+<g stroke="url(#lgff)" stroke-width="13"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+<g stroke="#fff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="butt" transform="translate(-2.2 -2.6)"><path transform="translate(0 0)" d="M43 7H17L7 17V24L17 34H33L43 44V51L33 61H7"/><path transform="translate(57 0)" d="M7 7V61M41 7L15 34L41 61"/><path transform="translate(112 0)" d="M7 7V61"/><path transform="translate(133 0)" d="M7 7H27L43 23V45L27 61H7Z"/><path transform="translate(190 0)" d="M7 61V7H33L43 17V25L33 35H9M27 35L43 61"/><path transform="translate(247 0)" d="M7 7V47L21 61H29L43 47V7"/><path transform="translate(304 0)" d="M7 61V7L43 61V7"/></g>
+</g>
+</svg></a>
+    <p class="made">SKIDRUN is made by Porsuk Games in Türkiye. Questions and bug reports: <a href="mailto:hello@skid.run">hello@skid.run</a>.<br><span><a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of service</a> · <a href="/guide/">Guide</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></span></p>
+    <div class="foot-act"><a class="btn-line light" href="/">Play SKIDRUN<i aria-hidden="true"></i></a><details class="lang up" id="lang-foot" data-lang-menu><summary><span class="sr">Language: </span><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M2.5 10h15M10 2.5c-2.6 2.4-2.6 12.6 0 15M10 2.5c2.6 2.4 2.6 12.6 0 15"/></svg><span class="lang-cur" lang="en">English</span></summary>
+    <ul class="lang-list" role="list"><li><a href="/guide/troubleshooting/" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a></li><li><a href="/tr/guide/troubleshooting/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li></ul></details></div>
+    <p class="copy-y num">© 2026 SKIDRUN · skid.run</p>
+  </div>
+</footer></div>
+  </body>
+</html>

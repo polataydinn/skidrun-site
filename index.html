@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="google-adsense-account" content="ca-pub-4187296694066185" />
+    <script>
+      // the game needs a secure context; the live site redirects plain http to https (local hosts are untouched)
+      if (location.protocol === 'http:' && /(^|\.)skid\.run$/.test(location.hostname)) location.replace('https://skid.run' + location.pathname + location.search + location.hash);
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1b1f3b" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <!--seo:start-->
+    <title>SKIDRUN: Play the Daily Driving Game, Free in Your Browser</title>
+    <meta name="description" content="Drive today’s track in SKIDRUN: a free online car game with a real H-pattern manual gearbox, one new road a day for everyone and one leaderboard. No download." />
+    <link rel="canonical" href="https://skid.run/" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SKIDRUN" />
+    <meta property="og:title" content="SKIDRUN: Play the Daily Driving Game, Free in Your Browser" />
+    <meta property="og:description" content="Drive today’s track in SKIDRUN: a free online car game with a real H-pattern manual gearbox, one new road a day for everyone and one leaderboard. No download." />
+    <meta property="og:url" content="https://skid.run/" />
+    <meta property="og:image" content="https://skid.run/og-card.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="SKIDRUN" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SKIDRUN: Play the Daily Driving Game, Free in Your Browser" />
+    <meta name="twitter:description" content="Drive today’s track in SKIDRUN: a free online car game with a real H-pattern manual gearbox, one new road a day for everyone and one leaderboard. No download." />
+    <meta name="twitter:image" content="https://skid.run/og-card.jpg" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://skid.run/#org","name":"Porsuk Games","url":"https://skid.run/","email":"hello@skid.run","logo":{"@type":"ImageObject","url":"https://skid.run/icon-512.png","width":512,"height":512}},{"@type":"WebSite","@id":"https://skid.run/#website","url":"https://skid.run/","name":"SKIDRUN","inLanguage":["en","tr","de","fr","es","pt-BR","it","ru","pl","nl","uk","ja","ko","zh-CN","zh-TW","ar","hi","id"],"publisher":{"@id":"https://skid.run/#org"}},{"@type":"VideoGame","@id":"https://skid.run/#game","name":"SKIDRUN","url":"https://skid.run/","description":"Drive today’s track in SKIDRUN: a free online car game with a real H-pattern manual gearbox, one new road a day for everyone and one leaderboard. No download.","image":"https://skid.run/og-card.jpg","genre":["Racing","Driving","Time trial"],"gamePlatform":"Web browser","applicationCategory":"GameApplication","operatingSystem":"Any","playMode":["SinglePlayer","MultiPlayer"],"inLanguage":["en","tr","de","fr","es","pt-BR","it","ru","pl","nl","uk","ja","ko","zh-CN","zh-TW","ar","hi","id"],"author":{"@id":"https://skid.run/#org"},"publisher":{"@id":"https://skid.run/#org"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://skid.run/","description":"Free to play. Optional in-app purchases."}}]}</script>
+    <!--seo:end-->
+    <script>
+      // dev/test only: ?nohmr=1 blocks Vite's reload socket so long automated runs survive edits (other sockets untouched)
+      if (/[?&]nohmr=1/.test(location.search)) {
+        const WS = window.WebSocket;
+        window.WebSocket = class extends WS {
+          constructor(url, p) {
+            const hmr = p === 'vite-hmr' || (Array.isArray(p) && p.includes('vite-hmr'));
+            // a socket that never opens, never closes: the Vite client just stays quiet
+            if (hmr) return { readyState: 0, addEventListener() {}, removeEventListener() {}, send() {}, close() {} };
+            super(url, p);
+          }
+        };
+      }
+    </script>
+    <style>html,body{background:#1b1f3b;height:100%;margin:0;overflow:hidden}canvas#game{display:block;position:fixed;inset:0}html,body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;touch-action:pan-x pan-y;overscroll-behavior:none;-webkit-text-size-adjust:100%}body *,canvas#game{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}input,textarea,[contenteditable=true]{-webkit-user-select:text;user-select:text}#boot{z-index:50;opacity:0;visibility:hidden;pointer-events:none;background:radial-gradient(at 50% 45%,#2b3160 0%,#1b1f3b 70%);flex-direction:column;justify-content:center;align-items:center;gap:28px;transition:opacity .35s,visibility 0s linear .35s;display:flex;position:fixed;inset:0}#boot.first,#boot.show{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .2s}#boot.show:not(.first){background:#1b1f3bb8}#boot img{filter:drop-shadow(0 6px 18px #00000059);width:min(420px,70vw);height:auto}#boot .bar{background:#ffffff24;border-radius:3px;width:min(220px,50vw);height:6px;overflow:hidden}#boot .bar i{transform-origin:0;will-change:transform;background:#ffc93c;border-radius:3px;width:100%;height:100%;display:block;transform:scaleX(0)}[dir=rtl] #boot .bar i{transform-origin:100%}#bg{z-index:-1;background:radial-gradient(at 50% 45%,#2b3160 0%,#1b1f3b 70%);position:fixed;inset:0}#site-info{z-index:-1;color:#fffaf2;font:17px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;position:fixed;inset:0;overflow:hidden}#site-info .in{max-width:68ch;margin:0 auto;padding:40px 24px 56px}#site-info h1{margin:0 0 18px;font-size:30px;line-height:1.15}#site-info h2{margin:30px 0 10px;font-size:21px}#site-info p,#site-info li{color:#e4e1ea}#site-info a{color:#ffc93c}#site-info kbd{border:1px solid #ffffff59;border-radius:4px;padding:2px 6px;font:600 .85em/1 ui-monospace,monospace}#site-info .ns{background:#2b3160;border-left:4px solid #ff6a2b;padding:14px 16px}</style>
+    <noscript><style>html,body{height:auto;overflow:auto}#boot,#bg{display:none}#site-info{z-index:auto;position:static;overflow:visible}body *,#site-info *{-webkit-user-select:text;user-select:text}</style></noscript>
+    <script>
+      // phones: long press must not select text or open the callout menu, two fingers must not zoom the page
+      (function () {
+        var editable = function (t) { return !!(t && t.closest && t.closest('input, textarea, [contenteditable="true"]')); };
+        var stop = function (e) { e.preventDefault(); };
+        document.addEventListener('selectstart', function (e) { if (!editable(e.target)) e.preventDefault(); });
+        document.addEventListener('contextmenu', function (e) { if (!editable(e.target) && matchMedia('(pointer: coarse)').matches) e.preventDefault(); });
+        ['gesturestart', 'gesturechange', 'gestureend'].forEach(function (n) { document.addEventListener(n, stop, { passive: false }); });
+        document.addEventListener('touchmove', function (e) { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+        var last = 0;
+        document.addEventListener('touchend', function (e) {
+          var now = Date.now();
+          if (now - last < 320 && !editable(e.target) && !(e.target.closest && e.target.closest('button, a, [role="button"], [data-act]'))) e.preventDefault();
+          last = now;
+        }, { passive: false });
+        window.addEventListener('wheel', function (e) { if (e.ctrlKey) e.preventDefault(); }, { passive: false });
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/main-DAEHWDHU.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-P3Pd_6ND.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-CyxyHGGP.js">
+    <link rel="modulepreload" crossorigin href="/assets/day-CyfNZ-C-.js">
+  </head>
+  <body>
+    <main id="site-info" class="site-info">
+      <div class="in">
+        <noscript><p class="ns"><strong>SKIDRUN is a 3D game that runs in your browser and needs JavaScript and WebGL.</strong> Turn JavaScript on for skid.run and reload this page to play. The text and the guide linked below work without it.</p></noscript>
+        <h1>SKIDRUN: a daily driving time trial with a manual gearbox</h1>
+        <p>SKIDRUN is a free driving game that runs in your web browser, with no download and no account. Every day at 00:00 UTC a new track is generated from the date, so every driver in the world gets the same road: the same corners, crests, bridges and climbs. You drive it from the start arch to the finish arch as fast as you can, and your best time goes on one leaderboard for that day. At midnight the board closes, yesterday’s top ten win Lugs, and a new road appears.</p>
+        <h2>How to play</h2>
+        <p>On a computer you drive with a real H-pattern manual gearbox: <kbd>W</kbd> is the throttle, <kbd>S</kbd> the brake, <kbd>A</kbd> and <kbd>D</kbd> steer and <kbd>Space</kbd> pulls the handbrake. Hold <kbd>Shift</kbd> to press the clutch, move the mouse to push the gear stick through the gate, then let go of <kbd>Shift</kbd>. There are five forward gears and reverse, and the engine pulls hardest high in the rev range, so choosing the right gear for each corner and climb matters as much as the line you take.</p>
+        <p>The clock starts the moment the car first moves; there is no countdown. Fall off the road, end up in water or get stuck and the run starts again from the start line, and <kbd>R</kbd> restarts it whenever you like. Your best run drives beside you as a ghost car, so every attempt is a race against yourself.</p>
+        <p>On a phone or tablet the car accelerates by itself. You shift with your finger on an on-screen gear gate in the bottom right corner, steer with two buttons on the left, and brake and drift with the buttons beside the gate.</p>
+        <h2>Fair by design</h2>
+        <p>Every car drives exactly the same. Paint, rims, trails and the other items you earn from crates only change how a car looks, and every crate shows its odds before you open it. You can also practise on other maps, or open a room, share its five-character code and race up to eight friends on the same road. Signing in with Google is optional and only keeps your times on every device.</p>
+        <h2>Learn more</h2>
+        <ul>
+          <li><a href="/guide/">The SKIDRUN guide</a></li>
+          <li><a href="/guide/first-run/">Getting started: your first run</a></li>
+          <li><a href="/guide/manual-gearbox/">The manual gearbox explained</a></li>
+          <li><a href="/guide/phone-and-tablet/">Driving on a phone or tablet</a></li>
+          <li><a href="/guide/finding-time/">Finding time: lines, braking and drifting</a></li>
+          <li><a href="/guide/daily-track-and-leaderboard/">How the daily track and the leaderboard work</a></li>
+          <li><a href="/guide/practice-and-worlds/">Practice mode and the worlds</a></li>
+          <li><a href="/guide/rooms/">Rooms: racing your friends</a></li>
+          <li><a href="/guide/lugs-crates-odds/">Lugs, crates and odds</a></li>
+          <li><a href="/guide/faq/">Frequently asked questions</a></li>
+          <li><a href="/about">About SKIDRUN</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/en/">SKIDRUN at a glance</a></li>
+          <li><a href="/privacy">Privacy policy</a></li>
+          <li><a href="/terms">Terms of service</a></li>
+        </ul>
+        <p>Türkçe: <a href="/tr/guide/" hreflang="tr" lang="tr">SKIDRUN rehberi</a>. SKIDRUN is made by Porsuk Games in Türkiye. Contact: <a href="mailto:hello@skid.run">hello@skid.run</a>.</p>
+      </div>
+    </main>
+    <script>document.getElementById('site-info').inert = true;</script>
+    <div id="bg" aria-hidden="true"></div>
+    <div id="boot" class="first" aria-busy="true"><img src="/logo.svg" alt="SKIDRUN" /><div class="bar" role="progressbar" aria-label="Loading"><i></i></div></div>
+    <script>
+      // loading bar (docs/integration.md "Loading"): runs before the game's scripts. One value that never goes back:
+      // set(f) = a milestone was reached, toward(f, ms) = creep toward the next milestone (never reaching it), reset() = a
+      // new loading screen. The game drives it through src/game/loader.ts.
+      (function () {
+        var el = document.querySelector('#boot .bar i'), v = 0, goal = 0, end = 0;
+        function shown() { var m = /matrix\(([-\d.e]+)/.exec(getComputedStyle(el).transform); return m ? +m[1] : 0; }
+        function to(f, ms, ease) {
+          f = Math.min(1, Math.max(f, shown()));
+          el.style.transition = 'transform ' + Math.round(ms) + 'ms ' + ease;
+          el.style.transform = 'scaleX(' + f.toFixed(4) + ')';
+        }
+        var L = window.__load = {
+          set: function (f) {
+            if (f > v) v = Math.min(1, f);
+            // a creep toward a later milestone goes on from here (the rest of its time); else a short move to v
+            var left = end - Date.now();
+            if (goal > v && left > 50) to(goal, left, 'cubic-bezier(.2,.65,.35,1)'); else to(v, 280, 'ease-out');
+          },
+          toward: function (f, ms) {
+            if (f <= v) return;
+            goal = v + (f - v) * 0.9; end = Date.now() + ms * 1.6;
+            to(goal, ms * 1.6, 'cubic-bezier(.2,.65,.35,1)');
+          },
+          reset: function () { v = goal = end = 0; el.style.transition = 'none'; el.style.transform = 'scaleX(0)'; void el.offsetWidth; },
+          value: function () { return v; },
+        };
+        // first screen: the page's scripts are downloading (a rough guess from the connection, when the browser tells it)
+        var c = navigator.connection, mbit = c && c.downlink > 0 ? c.downlink : 4;
+        L.toward(0.3, Math.min(20000, 600 + 7200 / mbit));
+      })();
+    </script>
+  </body>
+</html>
