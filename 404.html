@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Page not found | SKIDRUN</title>
+<meta name="robots" content="noindex" />
+<meta name="theme-color" content="#1b1f3b" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<style>
+html,body{margin:0;height:100%;background:#1b1f3b;color:#fffaf2;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:32px;text-align:center;box-sizing:border-box}
+img{width:min(360px,70vw);height:auto}
+h1{margin:0;font-size:28px;font-weight:800;letter-spacing:.02em}
+p{margin:0;color:#cfcbd9;max-width:44ch}
+.go{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+a{color:#fffaf2}
+.go a{display:inline-block;padding:12px 20px;font-weight:700;text-decoration:none;border:2px solid #ff6a2b}
+.go a.play{background:#ff6a2b;color:#0b0d22}
+</style>
+</head>
+<body>
+<main>
+<img src="/logo.svg" alt="SKIDRUN" width="420" height="120" />
+<h1>This road does not exist.</h1>
+<p>The page you asked for is not here. Today’s track is waiting.</p>
+<div class="go"><a class="play" href="/">Play SKIDRUN</a><a id="home" href="/en/">About the game</a></div>
+</main>
+<script>
+(function () {
+  var L = {"en":{"path":"/en/","name":"English"},"tr":{"path":"/tr/","name":"Türkçe"},"de":{"path":"/de/","name":"Deutsch"},"fr":{"path":"/fr/","name":"Français"},"es":{"path":"/es/","name":"Español"},"pt":{"path":"/pt/","name":"Português (Brasil)"},"it":{"path":"/it/","name":"Italiano"},"ru":{"path":"/ru/","name":"Русский"},"pl":{"path":"/pl/","name":"Polski"},"nl":{"path":"/nl/","name":"Nederlands"},"uk":{"path":"/uk/","name":"Українська"},"ja":{"path":"/ja/","name":"日本語"},"ko":{"path":"/ko/","name":"한국어"},"zh-cn":{"path":"/zh-CN/","name":"简体中文"},"zh-tw":{"path":"/zh-TW/","name":"繁體中文"},"ar":{"path":"/ar/","name":"العربية"},"hi":{"path":"/hi/","name":"हिन्दी"},"id":{"path":"/id/","name":"Bahasa Indonesia"}};
+  var seg = location.pathname.split('/')[1] || '';
+  var hit = L[seg.toLowerCase()];
+  if (hit && seg + '/' !== hit.path.slice(1, seg.length + 2)) { location.replace(hit.path + location.pathname.split('/').slice(2).join('/') + location.search); return; }
+  var want = null;
+  try { want = localStorage.getItem('skidrun.home.lang'); } catch (e) {}
+  var list = want ? [want] : (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || '']);
+  for (var i = 0; i < list.length; i++) {
+    var t = String(list[i] || '').toLowerCase();
+    var k = t.indexOf('zh') === 0 ? (/hant|tw|hk|mo/.test(t) ? 'zh-tw' : 'zh-cn') : t.split(/[-_]/)[0];
+    if (L[k]) { var a = document.getElementById('home'); a.href = L[k].path; a.textContent = 'About the game (' + L[k].name + ')'; a.lang = k; break; }
+  }
+})();
+</script>
+</body>
+</html>

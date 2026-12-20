@@ -1,0 +1,5 @@
+# SKIDRUN (https://skid.run): everything may be crawled. Landing pages per language: /<lang>/ (see the sitemap).
+User-agent: *
+Allow: /
+
+Sitemap: https://skid.run/sitemap.xml
